@@ -1,5 +1,5 @@
 <div align="center">
-  <h1>Kortex Simple Version 0.1 - coming out very soon!</h1>
+  <h1>Kortex Simple Version 0.1 - out now!</h1>
   <p>A minimalist AI desktop assistant for Windows - fast, local, and subscription-free.</p>
 </div>
 
