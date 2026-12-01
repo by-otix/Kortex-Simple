@@ -13,7 +13,7 @@
 
 - **Minimalist Interface** - Clean dark mode, small window.
 - **Bring Your Own Key (BYOK)** - Connect your own OpenRouter API key (including `:free` models) with zero subscription fees, you can also use your subsrcribtion api-key too.
-- **No Account Required** - Enter your name and API key on first launch and start immediately.
+- **No Account Required** - Enter your API key on first launch and start immediately.
 - **Desktop Automation (MCP)** - Optional system control.
 
 ---
