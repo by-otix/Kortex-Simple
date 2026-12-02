@@ -39,8 +39,8 @@
 ---
 
 ## Very Important:
-- **Antivirus programms** might alert you, that this file is not safe and checks the file **(avast does it)**. But be sure that we **dont use viruses, or malwares in our work.**
-- Wait until the file is checked, or skip the alert, **a setup window should open now**.
+- **Antivirus programms** might alert you, that this file is not safe. But be sure that we **dont use viruses, or malwares in our work.**
+- **Continue the installation**, and a setup window should open now.
 - You can also check the file yourself under: **[virustotal.com](https://www.virustotal.com)**.
 
 ---
