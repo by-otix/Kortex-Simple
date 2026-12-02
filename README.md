@@ -9,12 +9,12 @@
 
 ## Overview
 
-**Kortex Simple** is a distraction-free desktop assistant built with a clean dark interface. Designed around simplicity, it removes unnecessary clutter, account walls, and recurring fees while giving you full control over your preferred AI models.
+**Kortex Simple** is a distraction-free desktop assistant built with a clean dark interface. Designed around simplicity, it removes unnecessary clutter, account walls, and recurring fees.
 
-- **Minimalist-Interface** - Clean dark mode, small window.
-- **Use Your Own Key** - Create your OpenRouter API-Key under: **[openrouter.ai](https://openrouter.ai/)**.
-- **No Account Required** - Enter your API key on first launch and start immediately.
-- **MCP-Function** - Can complete simple tasks for example: **open apps for you.**
+- **Minimalist-Interface**: Clean dark mode, small window.
+- **Use Your Own Key**: Create your OpenRouter API-Key under: **[openrouter.ai](https://openrouter.ai/)**.
+- **No Account Required**: Enter your API key on first launch and start immediately.
+- **MCP-Function**: Can complete simple tasks for example: **open apps for you.**
 
 ---
 
@@ -34,6 +34,8 @@
 2. **Completing Commands:** dont might complete your commands completly.
 3. **Long respond time:** might take a while to understand your command.
 4. **App start:** might not open fast.
+
+---
 
 ## Very Important:
 - **Antivirus programms** might alert you, that this file is not safe and checks the file **(avast does it)**. But be sure that we **dont use viruses, or malwares in our work.**
