@@ -11,32 +11,33 @@
 
 **Kortex Simple** is a distraction-free desktop assistant built with a clean dark interface. Designed around simplicity, it removes unnecessary clutter, account walls, and recurring fees while giving you full control over your preferred AI models.
 
-- **Minimalist Interface** - Clean dark mode, small window.
-- **Bring Your Own Key (BYOK)** - Connect your own OpenRouter API key (including `:free` models) with zero subscription fees, you can also use your subsrcribtion api-key too.
+- **Minimalist-Interface** - Clean dark mode, small window.
+- **Use Your Own Key** - Create your OpenRouter API-Key under: **[openrouter.ai](https://openrouter.ai/)**.
 - **No Account Required** - Enter your API key on first launch and start immediately.
-- **Desktop Automation (MCP)** - Optional system control.
+- **MCP-Function** - Can complete simple tasks for example: **open apps for you.**
 
 ---
 
 ## Quick Start
 
 1. Download the latest version from **[Releases](https://github.com/by-otix/Kortex-Simple/releases)**.
-2. Launch **KortexSimple-Setup-0.1.exe** and complete the setup.
-3. Enter your **OpenRouter API key** *(available for free at [openrouter.ai](https://openrouter.ai))*, or use your subscribiton api-key.
-4. and now you are ready to go!, have fun using kortex simple!
+2. Open the downloaded zip-folder and click on the setup file named: **KortexSimpleSetup.exe**
+3. Complete the setup and **Kortex Simple** should launch.
+4. Connect your **OpenRouter API-Key** that you created and click on **Save Settings.**
+5. And now you are ready to go!, have fun using **Kortex Simple!**
 
 ---
 
 ## What can happen, when using Kortex Simple Version 0.1?
 
-1. **bugs/errors:** that is normal due to the first release.
-2. **completing commands:** dont might complete your commands completly.
-3. **long respond time:** might take a while to understand your command.
-4. **app start:** might not open fast.
+1. **Bugs/Errors:** that is normal due to the first release.
+2. **Completing Commands:** dont might complete your commands completly.
+3. **Long respond time:** might take a while to understand your command.
+4. **App start:** might not open fast.
 
 ## Very Important:
-- antivirus programms might alert you, that this file is not safe and checks the file (avast does it). But be sure that we **dont use viruses, or malwares in our work.**
-- Wait until the file is checked, or skip the alert, a setup window should open now.
-- Will be fixed as soon as possible
+- **Antivirus programms** might alert you, that this file is not safe and checks the file **(avast does it)**. But be sure that we **dont use viruses, or malwares in our work.**
+- Wait until the file is checked, or skip the alert, **a setup window should open now**.
+- You can also check the file yourself under: **[virustotal.com](https://www.virustotal.com)**.
 
 ---
