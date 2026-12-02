@@ -14,7 +14,7 @@
 - **Minimalist-Interface**: Clean dark mode, small window.
 - **Use Your Own Key**: Create your OpenRouter API-Key under: **[openrouter.ai](https://openrouter.ai/)**.
 - **No Account Required**: Enter your API key on first launch and start immediately.
-- **MCP-Function**: Can complete simple tasks for example: **open apps for you.**
+- **MCP-Function**: Can complete simple tasks for example: **opening apps for you.**
 - **Setup Version Feature**: You can switch from the **old version** to the **new version**. **Enable Notification to get notified when a new version is out!**
 
 ---
