@@ -15,13 +15,14 @@
 - **Use Your Own Key**: Create your OpenRouter API-Key under: **[openrouter.ai](https://openrouter.ai/)**.
 - **No Account Required**: Enter your API key on first launch and start immediately.
 - **MCP-Function**: Can complete simple tasks for example: **open apps for you.**
+- **Setup Version Feature**: You can switch from the **old version** to the **new version**. **Enable Notification to get notified when a new version is out!**
 
 ---
 
 ## Quick Start
 
-1. Download the latest version from **[Releases](https://github.com/by-otix/Kortex-Simple/releases)**.
-2. Open the downloaded zip-folder and click on the setup file named: **KortexSimpleSetup.exe**
+1. Download the **latest** version from **[Releases](https://github.com/by-otix/Kortex-Simple/releases)**.
+2. Open the downloaded **zip-folder** and click on the setup file named: **KortexSimpleSetup.exe**
 3. Complete the setup and **Kortex Simple** should launch.
 4. Connect your **OpenRouter API-Key** that you created and click on **Save Settings.**
 5. And now you are ready to go!, have fun using **Kortex Simple!**
