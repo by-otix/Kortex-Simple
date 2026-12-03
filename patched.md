@@ -3,7 +3,7 @@
 ## Patched Version: 0.1
 
 - **App improvments:** *fixed bugs/errors.*
-- **Fixed 2 issues:** 1. *new website*, *2. known issues*.
+- **Fixed 1 issue:** *1. known issues*.
 
 ## Download
 
