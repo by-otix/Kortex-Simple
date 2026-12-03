@@ -11,6 +11,8 @@
 
 <img width="6912" height="3456" alt="preview" src="https://github.com/user-attachments/assets/cb866f89-64b2-4db4-8bad-ebe5bdcabfe4" />
 
+---
+
 - **Minimalist-Interface**, Clean dark mode, small window.
 - **Use Your Own Key**, Create your openrouter api key under: **[openrouter.ai](https://openrouter.ai/)**.
 - **No Account Required**, Enter your api key on first launch and start immediately.
