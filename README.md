@@ -29,18 +29,9 @@
 
 ---
 
-## What can happen, when using Kortex Simple Version 0.1?
-
-1. **Bugs/Errors:** that is normal due to the first release.
-2. **Completing Commands:** dont might complete your commands completly.
-3. **Long respond time:** might take a while to understand your command.
-4. **App start:** might not open fast.
-
----
-
 ## Very Important:
 - **Antivirus programms** might alert you, that this file is not safe. But be sure that we **dont use viruses, or malwares in our work.**
 - **Continue the installation**, and a setup window should open now.
-- You can also check the file yourself under: **[virustotal.com](https://www.virustotal.com)**.
+- You can also check the **file** yourself under: **[virustotal.com](https://www.virustotal.com)**.
 
 ---
