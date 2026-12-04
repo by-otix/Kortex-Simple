@@ -1,9 +1,10 @@
 <div align="center">
-  <h1>Kortex Simple Version 0.1</h1>
+  <h1>Kortex Simple</h1>
   <p>A lightweight, subscription-free AI desktop assistant for Windows.</p>
 </div>
 
- <img width="6912" height="3456" alt="ӄor (1)" src="https://github.com/user-attachments/assets/c49eb2ff-754a-4144-8194-2c106f821613" />
+<img width="6912" height="3456" alt="ӄor" src="https://github.com/user-attachments/assets/df08e78c-b61a-4dee-b568-79078e265bd0" />
+
 
 ---
 
@@ -57,12 +58,11 @@
 
 ## Roadmap
 
-### Version 0.1 - (Patched)
+### Improvments
 - [x] *patch release.*
 - [x] *bug-fixes and stability improvements.*
 
-### Next Version: 0.2
-
+### Next Improvments
 - [ ] *in progress...*
 
 ---
