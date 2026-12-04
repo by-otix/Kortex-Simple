@@ -1,0 +1,13 @@
+Kortex Guide (step by step setup)
+
+1. download the kortexsetup file (antivirus could turn on, but dont worry we don´t put viruses in our work)
+2. setup the language in the setup menu
+3. kortex simple app opens, enter your openrouter api-key that you created on the "https://openrouter.ai/" site or use your own subscribtion key.
+4. ready to go!, kortex simple now starts and you can type in your request and kortex replys very quickly to your request
+5. you can change the language any time, if you selected a wrong language in the setup menu
+
+have fun using kortex simple!
+
+kind regards,
+
+byotix
