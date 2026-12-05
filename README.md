@@ -18,7 +18,6 @@
 - **Use Your Own Key**, Create your openrouter api key under: **[openrouter.ai](https://openrouter.ai/)**.
 - **No Account Required**, Enter your api key on first launch and start immediately.
 - **MCP-Function**, Can complete **simple tasks** for example: **opening apps for you.**
-- **Setup Version Feature**, You can switch from the **old version** to the **new version**. **Enable Notifications to get notified when a new version is out!**
 
 ---
 
@@ -56,13 +55,14 @@
 
 ---
 
-## Roadmap
+## Roadmap-Improvments
 
 ### Improvments
 - [x] *patch release.*
 - [x] *bug-fixes and stability improvements.*
+- [x] *setup menu improvments: bugs/errors*
 
 ### Next Improvments
-- [ ] *setup menu improvments: bugs/errors*
+- [ ] *in progress...*
 
 ---
