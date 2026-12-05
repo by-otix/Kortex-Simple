@@ -15,8 +15,8 @@
 ---
 
 - **Minimalist-Interface**, Clean dark mode, small window.
-- **Use Your Own Key**, Create your openrouter api key under: **[openrouter.ai](https://openrouter.ai/)**.
-- **No Account Required**, Enter your api key on first launch and start immediately.
+- **Use Your Own Key**, Create your **openrouter api key** under: **[openrouter.ai](https://openrouter.ai/)**.
+- **No Account Required**, Enter your **api key** on **first launch** and start immediately.
 - **MCP-Function**, Can complete **simple tasks** for example: **opening apps for you.**
 
 ---
@@ -32,10 +32,10 @@
 ## Quick Start
 
 1. Download the **latest** version from **[Releases](https://github.com/by-otix/Kortex-Simple/releases)**.
-2. Open the downloaded **zip-folder (24,65MB)** and click on the setup file named **KortexSimpleSetup.exe**
+2. Open the downloaded **zip-folder (24,7MB)** and click on the setup file named **KortexSimpleSetup.exe**
 3. Complete the setup and **Kortex Simple** should launch.
 4. Connect your **openrouter api key** that you created and click on **Save Settings.**
-5. And now you are ready to go!, have fun using **Kortex Simple!**
+5. And now you are **ready to go!**, have fun using **Kortex Simple!**
 
 ---
 
@@ -61,6 +61,7 @@
 - [x] *patch release.*
 - [x] *bug-fixes and stability improvements.*
 - [x] *setup menu improvments: bugs/errors*
+- [x] "version" renamed to "patch"
 
 ### Next Improvments
 - [ ] *in progress...*
