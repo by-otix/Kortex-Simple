@@ -63,6 +63,6 @@
 - [x] *bug-fixes and stability improvements.*
 
 ### Next Improvments
-- [ ] *in progress...*
+- [ ] *setup menu improvments: bugs/errors*
 
 ---
