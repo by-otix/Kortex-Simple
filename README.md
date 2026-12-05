@@ -10,7 +10,7 @@
 
 ## Overview
 
-<img width="6912" height="3456" alt="preview" src="https://github.com/user-attachments/assets/cb866f89-64b2-4db4-8bad-ebe5bdcabfe4" />
+<img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/bb321d63-069a-4354-a8ea-8ccee9d053ae" />
 
 ---
 
@@ -32,7 +32,7 @@
 ## Quick Start
 
 1. Download the **latest** version from **[Releases](https://github.com/by-otix/Kortex-Simple/releases)**.
-2. Open the downloaded **zip-folder** and click on the setup file named **KortexSimpleSetup.exe**
+2. Open the downloaded **zip-folder (24,65MB)** and click on the setup file named **KortexSimpleSetup.exe**
 3. Complete the setup and **Kortex Simple** should launch.
 4. Connect your **openrouter api key** that you created and click on **Save Settings.**
 5. And now you are ready to go!, have fun using **Kortex Simple!**
@@ -41,7 +41,7 @@
 
  ## Security & Privacy
 
-- Your **api usage** may incur **costs (only if you have a subscription in openrouter.ai)**.
+- Your **api usage** may incur **costs (only if you have a subscription on openrouter.ai)**.
 - **Never** share your **api key with anyone**.
 - **Review commands** before allowing them to **execute**.
 
