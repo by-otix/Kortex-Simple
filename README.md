@@ -10,7 +10,7 @@
 
 ## Overview
 
-<img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/bb321d63-069a-4354-a8ea-8ccee9d053ae" />
+<img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/de438b0e-c142-4b3e-aed6-2bf86382342b" />
 
 ---
 
