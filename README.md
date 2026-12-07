@@ -60,8 +60,8 @@
 ### Improvments
 - [x] *patch release.*
 - [x] *bug-fixes and stability improvements.*
-- [x] *setup menu improvments: bugs/errors*
-- [x] "version" renamed to "patch"
+- [x] *setup menu improvments: bugs/errors.*
+- [x] "version" renamed to "patch."
 
 ### Next Improvments
 - [ ] *in progress...*
