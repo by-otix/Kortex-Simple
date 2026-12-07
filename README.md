@@ -55,15 +55,15 @@
 
 ---
 
-## Roadmap-Improvments
+## Roadmap-Improvements
 
-### Improvments
+### Improvements
 - [x] *patch release.*
 - [x] *bug-fixes and stability improvements.*
-- [x] *setup menu improvments: bugs/errors.*
+- [x] *setup menu improvements: bugs/errors.*
 - [x] *"version" renamed to "patch."*
 
-### Next Improvments
+### Next Improvements
 - [ ] *in progress...*
 
 ---
