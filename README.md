@@ -21,6 +21,12 @@
 
 ---
 
+## Showcase
+
+https://github.com/user-attachments/assets/e5a3e9ed-54f6-477e-ac91-534056b3002c
+
+---
+
 ## Requirements
 
 1. **Windows 10/11.**
