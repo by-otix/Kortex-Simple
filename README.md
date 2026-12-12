@@ -15,7 +15,7 @@
 ---
 
 - **Minimalist-Interface**, Clean dark mode, small window.
-- **Use Your Own Key**, Create your **openrouter api key** under: **[openrouter.ai](https://openrouter.ai/)**.
+- **Use Your Own Key**, Create your **openrouter api key** under: **[openrouter.ai](https://openrouter.ai/).**
 - **No Account Required**, Enter your **api key** on **first launch** and start immediately.
 - **MCP-Function**, Can complete **simple tasks** for example: **opening apps for you.**
 
@@ -37,19 +37,20 @@ https://github.com/user-attachments/assets/e5a3e9ed-54f6-477e-ac91-534056b3002c
 
 ## Quick Start
 
-1. Download the **latest** version from **[Releases](https://github.com/by-otix/Kortex-Simple/releases)**.
-2. Open the downloaded **zip-folder (24,7MB)** and click on the setup file named **KortexSimpleSetup.exe**
-3. Complete the setup and **Kortex Simple** should launch.
-4. Connect your **openrouter api key** that you created and click on **Save Settings.**
-5. And now you are **ready to go!**, have fun using **Kortex Simple!**
+1. Download the **latest** version from **[Releases](https://github.com/by-otix/Kortex-Simple/releases).**
+2. Open the downloaded **zip-folder (24,7MB)** and **unzip the folder.**
+3. Go to **the unziped folder** and click on the file named **KortexSimpleSetup.exe.**
+4. Complete the setup and **Kortex Simple** should launch.
+5. Connect your **openrouter api key** that you created and click on **Save Settings.**
+6. And now you are **ready to go!**, have fun using **Kortex Simple!**
 
 ---
 
  ## Security & Privacy
 
-- Your **api usage** may incur **costs (only if you have a subscription on openrouter.ai)**.
-- **Never** share your **api key with anyone**.
-- **Review commands** before allowing them to **execute**.
+- Your **api usage** may incur **costs (only if you have a subscription on openrouter.ai).**
+- **Never** share your **api key with anyone.**
+- **Review commands** before allowing them to **execute.**
 
 ---
 
@@ -67,7 +68,7 @@ https://github.com/user-attachments/assets/e5a3e9ed-54f6-477e-ac91-534056b3002c
 - [x] *patch release.*
 - [x] *bug-fixes and stability improvements.*
 - [x] *setup menu improvements: bugs/errors.*
-- [x] *"version" renamed to "patch."*
+- [x] *"version" renamed to "patch".*
 
 ### Next Improvements
 - [ ] *new patch coming soon...*
