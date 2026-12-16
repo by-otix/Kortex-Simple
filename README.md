@@ -7,20 +7,18 @@
 
 ---
 
-## Overview
+## Preview
 
-<img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/de438b0e-c142-4b3e-aed6-2bf86382342b" />
+<img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/8cd99904-50b2-4b47-9414-34b06eefa0e0" />
+
+---
+
+## Overview
 
 - **Minimalist-Interface**, Clean dark mode, small window.
 - **Use Your Own Key**, Create your **openrouter api key** under: **[openrouter.ai](https://openrouter.ai/).**
 - **No Account Required**, Enter your **api key**, and name on **first launch** and start immediately.
 - **MCP-Function**, Can complete **simple tasks** for example: **opening apps for you.**
-
----
-
-## Showcase
-
-https://github.com/user-attachments/assets/e5a3e9ed-54f6-477e-ac91-534056b3002c
 
 ---
 
