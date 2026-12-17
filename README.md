@@ -9,7 +9,7 @@
 
 ## Preview
 
-<img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/8cd99904-50b2-4b47-9414-34b06eefa0e0" />
+<img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/64d79b1a-7f32-4bca-9502-4fbd16e2d53c" />
 
 ---
 
