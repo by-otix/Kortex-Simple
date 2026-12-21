@@ -60,12 +60,5 @@
 
 ### Improvements
 - [x] *patch release.*
-- [x] *bug-fixes and stability improvements.*
-- [x] *setup menu improvements: bugs/errors.*
-- [x] *"version" renamed to "patch".*
-- [x] *released new update, with many features and functions.*
-
-### Next Improvements
-- [ ] *search for issues, and fix them.*
 
 ---
