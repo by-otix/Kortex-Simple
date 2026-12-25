@@ -26,7 +26,6 @@
 
 1. **Windows 10/11.**
 2. **Internet connection.**
-3. **OpenRouter api key.**
 
 ---
 
@@ -41,8 +40,7 @@
 ---
 
  ## Security & Privacy
-
-- Your **api usage** may incur **costs (only if you have a subscription on openrouter.ai).**
+ 
 - **Never** share your **api key with anyone.**
 - **Review commands** before allowing them to **execute.**
 
@@ -53,12 +51,5 @@
 - **Windows Defender or other antivirus software** may flag unsigned applications.
 - Always download **Kortex Simple from the official GitHub [Release](https://github.com/by-otix/Kortex-Simple/releases/tag/kortexsimplerelease) page or in [Payhip (Product)](https://payhip.com/b/JWPYF).**
 - You can **scan the downloaded file** using **[VirusTotal](https://www.virustotal.com/).**
-
----
-
-## Roadmap-Improvements
-
-### Improvements
-- [x] *patch release.*
 
 ---
