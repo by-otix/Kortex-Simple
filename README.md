@@ -3,12 +3,6 @@
   <p>A lightweight, subscription-free AI desktop assistant for Windows.</p>
 </div>
 
-<img width="6912" height="3456" alt="ӄor" src="https://github.com/user-attachments/assets/df08e78c-b61a-4dee-b568-79078e265bd0" />
-
----
-
-## Preview
-
 <img width="6912" height="3456" alt="Kopie von ӄor" src="https://github.com/user-attachments/assets/64d79b1a-7f32-4bca-9502-4fbd16e2d53c" />
 
 ---
