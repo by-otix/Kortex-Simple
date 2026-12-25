@@ -25,7 +25,6 @@
 ## Requirements
 
 1. **Windows 10/11.**
-2. **Internet connection.**
 
 ---
 
